@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agentic AI Conversation Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-logo">Agentic AI conversation generator</div>
+        <nav class="nav-links">
+            <button id="nav-home" class="nav-btn active">Home</button>
+            <button id="nav-docs" class="nav-btn">Documentation</button>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section id="view-home" class="view-section active-view">
+            <div class="hero-section">
+                <h1>Welcome to Agentic Prompt Home</h1>
+                <p>Architect robust, deterministic, multi-turn system instructions for large language models. Prevent model drift by partitioning your agent rules into structured behavioral blocks.</p>
+            </div>
+
+            <div class="dashboard-grid">
+                <div class="card form-card">
+                    <h2>prompt Generator </h2>
+                    <p class="subtitle">Fill out the parameters below to construct your specialized orchestrator prompt.</p>
+                    
+                    <form id="generator-form">
+                        <div class="form-group">
+                            <label for="input-goal">Core Goal / Objective</label>
+                            <input type="text" id="input-goal" placeholder="e.g., Onboard a new customer or conduct a technical mock interview" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="input-scenario">Scenario Context & Environment</label>
+                            <textarea id="input-scenario" rows="3" placeholder="e.g., The user is applying for a Senior React Engineer role. The company atmosphere is highly competitive." required></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="input-workflow">Steps / Workflow Sequence</label>
+                            <textarea id="input-workflow" rows="4" placeholder="Step 1: Greet and ask for resume background.&#10;Step 2: Ask a coding problem.&#10;Step 3: Collect feedback." required></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="input-persona">Agent Persona & Behavioral Identity</label>
+                            <input type="text" id="input-persona" placeholder="e.g., Strict yet constructive engineering manager" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="select-tone">Conversational Tone</label>
+                            <select id="select-tone">
+                                <option value="Formal">Formal</option>
+                                <option value="Informal">Informal</option>
+                            </select>
+                        </div>
+
+                        <button type="button" id="btn-generate" class="primary-btn">Generate Conversation Prompt</button>
+                    </form>
+                </div>
+
+                <div class="card output-card">
+                    <h2>Generated Prompt Block</h2>
+                    <p class="subtitle">Copy the structured system instructions block below directly into your LLM orchestrator (Gemini, ChatGPT, or Claude).</p>
+                    
+                    <div class="code-box-container">
+                        <textarea id="output-prompt-block" readonly placeholder="Click the 'Generate Conversation Prompt' button to compile your customized agentic prompt architecture..."></textarea>
+                        <button id="btn-copy" class="secondary-btn">Copy Code</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="view-docs" class="view-section">
+            <div class="docs-header">
+                <h1>Project Documentation</h1>
+                <p>Deep-dive into how the Agentic AI Prompt Generator structures complex multi-turn LLM behavior.</p>
+                <button id="docs-home-btn" class="accent-btn">← Back to Home / Generator</button>
+            </div>
+
+            <hr class="divider">
+
+            <div class="docs-grid">
+                <article class="docs-card">
+                    <h2>Project Documentation Overview</h2>
+                    <p>The <strong>Agentic AI Conversation Generator</strong> is engineered to rapidly structure advanced system instructions for modern LLM orchestrators. By isolating critical behavioral parameters into functional blocks (Goal, Scenario, Workflow, and Persona), it mitigates model drift and forces LLMs to adhere strictly to deterministic multi-step user engagement loops.</p>
+                    <p>Without this structured isolation, complex simulations frequently break down over long context windows, causing the AI agent to drop characters or jump ahead in the desired workflow.</p>
+                    <p>Core Methodology: Functional Block Isolation
+To prevent model drift and maintain strict compliance during complex, long-context simulations, the generator isolates critical behavioral parameters into four distinct functional blocks:
+
+Goal: Defines the ultimate objective of the interaction.
+
+Scenario: Establishes the setting, context, and constraints.
+
+Workflow: Forces the LLM to adhere to a deterministic, multi-step user engagement loop.
+
+Persona: Dictates the tone, style, and boundaries of the AI character.
+
+Why this matters: Without isolating these parameters, complex multi-turn simulations frequently break down over long context windows, causing the AI agent to drop its character or prematurely jump ahead in the defined workflow.<p></p>
+                </article>
+
+                <aside class="docs-card framework-recommendations">
+                    <h2>Recommended AI Frameworks & Tools</h2>
+                    <p>To scale these generated prompts into production-grade autonomous architectures, we recommend integrating them with the following agentic engineering frameworks:</p>
+                    
+                    <ul class="framework-list">
+                        <li>
+                            <span class="icon">⚡</span>
+                            <div>
+                                <strong>LangGraph / LangChain:</strong> Ideal for building stateful, multi-actor applications with cyclic loops—perfect for mapping complex conversational flows.
+                            </div>
+                        </li>
+                        <li>
+                            <span class="icon">⚡</span>
+                            <div>
+                                <strong>CrewAI:</strong> An exceptional framework for orchestrating role-playing autonomous AI agents to collaborate seamlessly on complex workflows.
+                            </div>
+                        </li>
+                        <li>
+                            <span class="icon">⚡</span>
+                            <div>
+                                <strong>LlamaIndex (Workflows):</strong> Best suited if your simulator relies heavily on deep context retrieval or RAG systems over internal data knowledge bases.
+                            </div>
+                        </li>
+                        <li>
+                            <span class="icon">⚡</span>
+                            <div>
+                                <strong>Gemini Live API / OpenAI Assistants:</strong> Excellent for native, low-latency audio/text streaming multi-turn simulation experiences.
+                            </div>
+                        </li>
+                    </ul>
+
+                    <div class="pro-tip">
+                        <strong>Pro-Tip:</strong> When pasting the generated prompt block into tools like Gemini Advanced or ChatGPT Plus, use the <em>"System Instructions"</em> field or API system message parameter for maximum behavioral compliance.
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
